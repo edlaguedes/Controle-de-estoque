@@ -1,0 +1,15 @@
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\bin\Debug\net10.0\CONTROLE DE ESTOQUE.exe
+C:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\bin\Debug\net10.0\CONTROLE DE ESTOQUE.deps.json
+C:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\bin\Debug\net10.0\CONTROLE DE ESTOQUE.runtimeconfig.json
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\bin\Debug\net10.0\CONTROLE DE ESTOQUE.dll
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\bin\Debug\net10.0\CONTROLE DE ESTOQUE.pdb
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.AssemblyInfoInputs.cache
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.AssemblyInfo.cs
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.csproj.CoreCompileInputs.cache
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.sourcelink.json
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.dll
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\refint\CONTROLE DE ESTOQUE.dll
+c:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.pdb
+C:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\CONTROLE DE ESTOQUE.genruntimeconfig.cache
+C:\Users\Ednaldo\OneDrive\Área de Trabalho\CONTROLE DE ESTOQUE\obj\Debug\net10.0\ref\CONTROLE DE ESTOQUE.dll
